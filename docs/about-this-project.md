@@ -1,0 +1,4 @@
+# Project
+This project is an IoT-based smart energy optimization and automation system designed to monitor and manage electricity usage efficiently in real time. It integrates multiple sensors, a microcontroller, cloud storage, and a web-based dashboard to provide complete visibility and control over energy consumption.
+The system collects environmental and electrical data such as temperature, humidity, voltage, current, and power consumption using sensors like DHT11 and ACS712. This data is processed by the ESP32 and transmitted to a cloud database, where it is stored and accessed by a web dashboard.
+The project focuses on reducing energy wastage, improving user awareness, and enabling intelligent automation. It also introduces features such as smart alerts, load prioritization, billing generation, and digital payment integration, making it a comprehensive solution for modern energy management.
